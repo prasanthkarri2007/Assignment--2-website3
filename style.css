@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(0, 191, 255);
+  font-family: cursive;
+  color: #414040;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  background-color: aliceblue;
+  padding: 0px 0px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#logo img {
+  height: 150px;
+  width: 150px;
+  object-fit: contain;
+}
+
+#username {
+  /* display: flex; */
+  /* text-decoration: none; */
+  list-style-type: none;  
+  /* list-style-type: none; */
+
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px #1a6fa3, 0 1px 0 #fff, 2px 2px 0 #00bfff;
+  color: #414040;
+  letter-spacing: 2px;
+  padding-right: 20px;
+}
+
+p{
+    list-style: none;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+ul li :hover {
+  display: flex;
+  color: rgb(6, 164, 237);
+  transform: translateY(-30%);
+  transition: 0.3s ease;
+  
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 20px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.left, .right {
+  flex: 1 1 600px;
+  max-width: 600px;
+  text-align: center;
+}
+
+#a {
+  color: rgb(255, 248, 169);
+  font-size: 3.2rem;
+}
+
+#b {
+  color: white;
+  font-size: 3.2rem;
+}
+
+.button {
+  margin-top: 30px;
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: white;
+  color: rgb(92, 192, 225);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 0 rgb(180, 220, 240), 0 6px 20px rgba(0,0,0,0.15);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: linear-gradient(to top, rgb(52, 204, 255), white);
+  color: rgb(87, 90, 91);
+}
+
+#rev {
+  color: beige;
+}
+
+img.image {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+/* --------------------
+   Responsive Design
+---------------------*/
+
+@media screen and (max-width: 1024px) {
+  ul {
+    gap: 20px;
+  }
+
+  #a, #b {
+    font-size: 2.5rem;
+  }
+
+  .button {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  #logo img {
+    height: 150px;
+    width: 150px;
+  }
+
+  .container {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  #a, #b {
+    font-size: 2rem;
+  }
+
+  .button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #a, #b {
+    font-size: 1.6rem;
+  }
+
+  .button {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+
+  #username {
+    list-style: none;
+    font-size: 1.1rem;
+  }
+
+  ul {
+    font-size: 1rem;
+  }
+}
